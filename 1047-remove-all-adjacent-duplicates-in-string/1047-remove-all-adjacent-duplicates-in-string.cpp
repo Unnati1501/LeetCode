@@ -2,23 +2,14 @@ class Solution {
 public:
     string removeDuplicates(string s) {
         string ans="";
-        stack<char>st;
-        for(int i=0;i<s.size();i++){
-            if(st.empty()){
-                st.push(s[i]);
-            }
-            else if(st.top()==s[i]){
-                st.pop();
+        for(char i : s){
+            if(!ans.empty() && ans.back()==i){
+                ans.pop_back();
             }
             else{
-                st.push(s[i]);
+                ans.push_back(i);
             }
         }
-        while(!st.empty()){
-            ans += st.top();
-            st.pop();
-        }
-        reverse(ans.begin(),ans.end());
         return ans;
     }
 };
