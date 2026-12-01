@@ -138,6 +138,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Unnati1501/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Unnati1501/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0198-house-robber](https://github.com/Unnati1501/LeetCode/tree/master/0198-house-robber) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Unnati1501/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Unnati1501/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Unnati1501/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -158,6 +159,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Unnati1501/LeetCode/tree/master/0169-majority-element) |
+| [0198-house-robber](https://github.com/Unnati1501/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Unnati1501/LeetCode/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/Unnati1501/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Unnati1501/LeetCode/tree/master/0238-product-of-array-except-self) |
