@@ -18,9 +18,7 @@ public:
 
             long long mid = low + (high - low) / 2;
 
-            long long cnt = mid/a + mid/b + mid/c
-                          - mid/ab - mid/bc - mid/ac
-                          + mid/abc;
+            long long cnt = mid/a + mid/b + mid/c- mid/ab - mid/bc - mid/ac+ mid/abc;
 
             if(cnt >= n) {
                 high = mid;
