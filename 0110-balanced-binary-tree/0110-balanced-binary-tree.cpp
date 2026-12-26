@@ -17,8 +17,8 @@ public:
             return p;
         }
 
-        pair<int,int> left = balanced(root->left);
-        pair<int,int> right = balanced(root->right);
+        pair<bool,int> left = balanced(root->left);
+        pair<bool,int> right = balanced(root->right);
 
         int leftans = left.first;
         int rightans = right.first;
