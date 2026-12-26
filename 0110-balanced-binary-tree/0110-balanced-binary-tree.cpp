@@ -11,23 +11,31 @@
  */
 class Solution {
 public:
-    int height(TreeNode* root){
-        if(root == NULL)
-            return 0;
-        int left = height(root->left);
-        int right = height(root->right);
-        int ans = max(left,right)+1;
+    pair<bool,int> balanced(TreeNode* root){
+        if(root==NULL){
+            pair<bool,int> p = make_pair(true,0);
+            return p;
+        }
+
+        pair<int,int> left = balanced(root->left);
+        pair<int,int> right = balanced(root->right);
+
+        int leftans = left.first;
+        int rightans = right.first;
+        int diff = abs(left.second-right.second)<=1;
+
+        pair<bool,int> ans;
+        ans.second = max(left.second,right.second)+1;
+
+        if(leftans && rightans && diff)
+            ans.first=true;
+        else
+            ans.first=false;
+
         return ans;
     }
+
     bool isBalanced(TreeNode* root) {
-        if(root==NULL)
-            return true;
-        int left = isBalanced(root->left);
-        int right = isBalanced(root->right);
-        int diff = abs(height(root->left)-height(root->right))<=1;
-        if(left && right && diff)
-            return true;
-        else
-            return false;
+        return balanced(root).first;
     }
 };
