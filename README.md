@@ -246,6 +246,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/Unnati1501/LeetCode/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/Unnati1501/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Unnati1501/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Unnati1501/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -396,6 +397,7 @@
 | [2256-minimum-average-difference](https://github.com/Unnati1501/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Unnati1501/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Unnati1501/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Unnati1501/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
