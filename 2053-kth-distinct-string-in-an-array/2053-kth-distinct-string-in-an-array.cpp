@@ -2,7 +2,6 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         map<string,int> mp;
-        vector<int> v;
         for(auto i:arr){
             mp[i]++;
         }
