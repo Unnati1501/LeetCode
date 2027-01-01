@@ -145,6 +145,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Unnati1501/LeetCode/tree/master/0002-add-two-numbers) |
 | [0202-happy-number](https://github.com/Unnati1501/LeetCode/tree/master/0202-happy-number) |
+| [0263-ugly-number](https://github.com/Unnati1501/LeetCode/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Unnati1501/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Unnati1501/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Unnati1501/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
